@@ -32,13 +32,18 @@ imputation, alignment, and especially variant calling.
 By creating a fully open-source BLink-seq chemistry, we've made linked reads more accessible than ever.
 We also created the BLink-seq organization as stewards and promotors of linked-read chemistry, regardless
 of platform. We've provided a knowledge base on this website of all things linked-read. We created the [LASTQ](/lastq)
-specification to unify linked-read data into a single platform-agnostic and future-proof format. We've been
-developing [Harpy](https://www.github.com/blinkseq/harpy), the go-to software suite for linked-read data for the
-last several years. We created the [Djinn](https://www.github.com/blinkseq/djinn) linked-read data format converter.
-We wrote [Mimick](https://www.github.com/blinkseq/mimick), the linked-read sequence simulator. We are reviving the [Lariat](https://github.com/10XGenomics/lariat)
-barcode-aware aligner as [Arachne](https://www.github.com/blinkseq/arachne). Despite creating our own linked-read chemistry, each of these tools remains open and
-compatible with the current popular chemistries[^1]. Our role is to empower the research
-community who wants to use linked-read sequencing.
+specification to unify linked-read data into a single platform-agnostic and future-proof format. Despite creating our
+own linked-read chemistry, each of these tools remains open and compatible with the current popular chemistries[^1].
+Our role is to empower the research community who wants to use linked-read sequencing.
+
+### Our Software
+- [Harpy](https://www.github.com/blinkseq/harpy): our flagship and go-to for processing linked-read data
+- [Djinn](https://www.github.com/blinkseq/djinn): linked-read data format converter
+- [Mimick](https://www.github.com/blinkseq/mimick): linked-read sequence simulator
+- [Arachne](https://www.github.com/blinkseq/arachne): linked-read aware sequence aligner, reviving [Lariat](https://github.com/10XGenomics/lariat) and [EMA](https://github.com/arshajii/ema)
+
+#### In the works
+- [Wraith](https://www.github.com/blinkseq/wraith): Julia port and upgrade to [WRATH](https://github.com/afto-UEFA/wrath) 
 
 [^1]: The current most popular linked-read chemistries are stLFR, TELL-seq, and haplotagging.
 There are others like LinkPrep, Illumina SLR, and LoopSeq, but there are few publications featuring their

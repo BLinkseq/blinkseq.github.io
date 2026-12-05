@@ -32,13 +32,13 @@ It's worth describing the obvious differences of the raw (FASTQ) data. Knowing t
 make sense of compatibilties/incompatibilities for software, or how you can convert between styles.
 **We strongly advocate for using Standard format**.
 
-| Type                                                          | Location | Format   | Invalid Encoding | Example                            |
-| :------------------------------------------------------------ | :---------------------------- | :------- | :------------------------------------ | :--------------------------------- |
-| [10X](#10x-genomics)                   | R1 read                       | `ATCG`   | `N`                                   | `AGGTTGGGTAAGATA...`               |
-| [BLink-seq](#blink-seq)                  | `BX:Z` and `VX:i` tags        |  `ACBD`      | `VX:i:0`                              | `BX:Z:31_442_512 VX:i:1`           |
-| [Haplotagging](#haplotagging) | `BX:Z` tag                    | `ACBD`   | `00` segment                          | `BX:Z:A04C54B96D11`                |
-| [stLFR](#stlfr)               | end of sequence ID            | `#1_2_3` | `0` segment                           | `@A003432423434:1:324#12_432_1`    |
-| [TELLseq](#tellseq)           | end of sequence ID            | `:ATCG`  | `N`                                   | `@A003432423434:1:324:TTACCACGAGG` |
+| Type                          | Location               | Format   | Invalid Encoding | Example                            |
+| :---------------------------- | :--------------------- | :------- | :--------------- | :--------------------------------- |
+| [10X](#10x-genomics)          | R1 read                | `ATCG`   | `N`              | `AGGTTGGGTAAGATA...`               |
+| [BLink-seq](#blink-seq)       | `BX:Z` and `VX:i` tags | `ACBD`   | `VX:i:0`         | `BX:Z:31_442_512 VX:i:1`           |
+| [Haplotagging](#haplotagging) | `BX:Z` tag             | `ACBD`   | `00` segment     | `BX:Z:A04C54B96D11`                |
+| [stLFR](#stlfr)               | end of sequence ID     | `#1_2_3` | `0` segment      | `@A003432423434:1:324#12_432_1`    |
+| [TELL-seq](#tell-seq)         | end of sequence ID     | `:ATCG`  | `N`              | `@A003432423434:1:324:TTACCACGAGG` |
 
 ---
 
@@ -125,7 +125,7 @@ the barcode recoded in the `1_2_3` format, where each segment is an integer.
   - actual results may vary
 
 ---
-#### TELL-seq
+### TELL-seq
 <strong>[Transposase Enzyme-Linked Long-read Sequencing](https://pmc.ncbi.nlm.nih.gov/articles/PMC7424984/)</strong>
 
 One of the presently available commercial linked-read options. TELLseq data is very similar to 10X, except the
