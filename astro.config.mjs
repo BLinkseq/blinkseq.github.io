@@ -10,6 +10,7 @@ export default defineConfig({
     starlight({
       customCss: [
         './src/style/global.css',
+        './src/style/colors.css',
         '@fontsource/opendyslexic/400.css',
         '@fontsource/opendyslexic/400-italic.css',
         '@fontsource/opendyslexic/700.css',
@@ -31,7 +32,7 @@ export default defineConfig({
       }),
         starlightScrollToTop({
           showProgressRing: true,
-          progressRingColor: '#b288f5',
+          progressRingColor: '#505bf1',
           borderRadius: '50',
         }),
       ],
@@ -50,7 +51,7 @@ export default defineConfig({
 				},
 			],
       components: {
-        LanguageSelect: './src/components/FontAndLanguageSelect.astro',
+       TwoColumnContent: "./src/components/RightTocToggle.astro",
       },
       head: [ // toggling accessbility fonts
         {
