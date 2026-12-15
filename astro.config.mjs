@@ -32,7 +32,7 @@ export default defineConfig({
       }),
         starlightScrollToTop({
           showProgressRing: true,
-          progressRingColor: '#505bf1',
+          progressRingColor: '#f150ae',
           borderRadius: '50',
         }),
       ],
